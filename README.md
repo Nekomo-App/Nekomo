@@ -18,7 +18,7 @@
   <a href="https://github.com/Nekomo-App/Nekomo/releases"><b>📦 Download</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/Nekomo-App/neko-source"><b>💻 Source</b></a> &nbsp;·&nbsp;
   <a href="https://discord.com/invite/E4Ezmgg7Ka"><b>💬 Discord</b></a> &nbsp;·&nbsp;
-  <a href="https://t.me/nekomoapp"><b>✈️ Telegram</b></a>
+  <a href="https://t.me/nekomoapp"><b>✈️ Telegram (release feed)</b></a>
 </p>
 
 </div>
