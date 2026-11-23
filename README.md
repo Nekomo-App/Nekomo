@@ -27,6 +27,9 @@
 > Nekomo **does not host, include or provide any content**, and it ships with **no sources, repositories or extensions**.
 > You add and install everything yourself. Please read the [DMCA & Legal Disclaimer](#️-dmca--legal-disclaimer) before using, distributing or contributing.
 
+> [!NOTE]
+> **A somewhat private community** — Nekosphere is community-driven and semi-private. Most projects are open, but some are members-only. Join the [Discord](https://discord.com/invite/E4Ezmgg7Ka) to take part.
+
 ---
 
 ## ✨ About
