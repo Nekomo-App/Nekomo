@@ -28,7 +28,7 @@
 > You add and install everything yourself. Please read the [DMCA & Legal Disclaimer](#️-dmca--legal-disclaimer) before using, distributing or contributing.
 
 > [!NOTE]
-> **A somewhat private community** — Nekosphere is community-driven. Join the [Discord](https://discord.com/invite/E4Ezmgg7Ka) to take part.
+> **A somewhat private community** — N𝖊kō𝖘𝖙𝖍𝖊𝖗𝖊 is community-driven. Join the [Discord](https://discord.com/invite/E4Ezmgg7Ka) to take part.
 
 ---
 
@@ -281,4 +281,4 @@ An **optional official repository** (free and legal sources only) can be added f
 
 ---
 
-*This project is developed and maintained by [Nekosphere](https://github.com/Nekomo-App) — founded, developed, and led by [N3K0](https://github.com/MarshMeadow).*
+*This project is developed and maintained by [N𝖊kō𝖘𝖙𝖍𝖊𝖗𝖊](https://github.com/Nekomo-App) — founded, developed, and led by [N3K0](https://github.com/MarshMeadow).*
